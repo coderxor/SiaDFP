@@ -1,6 +1,7 @@
 cff-version: 1.2.0
 message: "If you use SiaDFP in your research, please cite the journal article below."
 type: software
+license: MIT
 title: "SiaDFP"
 authors:
   - name: "SiaDFP contributors"

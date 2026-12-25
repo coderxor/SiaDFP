@@ -27,7 +27,7 @@ Take a 60-day history from a Seagate ST4000DM000 drive. Compare the first 30 day
 
 **Feature integration component** inside each sub-network (Fig. 12).
 
-<sub>© 2024 IEEE, reproduced from Fang et al., *IEEE Transactions on Services Computing* 17(5).</sub>
+<sub>© 2024 IEEE, reproduced from Fang et al., *IEEE Transactions on Services Computing* 17(5). Not covered by the MIT License.</sub>
 
 ## Results
 
@@ -74,3 +74,7 @@ If you use SiaDFP in your research, please cite the [journal article](https://ie
   doi     = {10.1109/TSC.2024.3394692}
 }
 ```
+
+## License
+
+The code is released under the [MIT License](./LICENSE).
